@@ -46,21 +46,21 @@ OfferDAO를 이용해서 각종 서비스 처리
 
 ## 6.View
 
-##6.1 createoffer.jsp
+## 6.1 createoffer.jsp
 form으로 새로운 교과목을 수강 신청 받아서 /docreate 요청
 
-##6.2 home.jsp
+## 6.2 home.jsp
 메뉴화면 구성
 
-##6.3 login.jsp
+## 6.3 login.jsp
 로그인 화면. Form으로 id와 password 입력받아 로그인 성공시 메뉴화면,
 실패시 에러 메세지와 다시 로그인 화면
 
-##6.4 offercreated.jsp
+## 6.4 offercreated.jsp
 수강신청 완료시 화면. 완료 메세지와 메뉴화면 링크로 구성 
 
-##6.5 offer.jsp
+## 6.5 offer.jsp
 년도/학기 별 총 이수 학점 리스트를 보여줌. 년도/학기 별 교과목 리스트를 보여주는 링크 첨부
 
-##6.6 suboffers.jsp
+## 6.6 suboffers.jsp
 교과목 정보를 모두 출력
