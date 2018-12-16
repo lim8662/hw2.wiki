@@ -6,11 +6,11 @@
 ### 1.1 HomeController
 1. 요청이 /면 view name으로 home을 보냄
 
-###1.2 LoginController
+### 1.2 LoginController
 1. 요청이 /login면 로그인 실패나 로그아웃 시 출력할 메세지를 설정하고
 view name으로 login을 보냄
 
-###1.3 OfferController
+### 1.3 OfferController
 1. 요청이 /offers면 OfferService를 이용해 년도/학기별 이수 총 학점 리스트를 불러와 
 model에 저장하고 view name으로 offers을 보냄
 
